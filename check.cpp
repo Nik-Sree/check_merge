@@ -1,3 +1,3 @@
 #include <bits/stdc.h>
 
-cout<< "Kuch bhi";
+cout<< "Kuch bhi mat likho";
